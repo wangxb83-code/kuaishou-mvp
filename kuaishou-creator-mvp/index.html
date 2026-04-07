@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>快手创作者工作台</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- 加载动画容器 -->
+<div id="loader">
+  <div class="loader-spin"></div>
+</div>
+
+<!-- 所有页面容器 -->
+<div id="app">
+  <!-- 首页 -->
+<!-- 首页 -->
+<div class="page active" id="page-home">
+  <!-- 顶部用户信息卡片 -->
+  <div class="card user-card">
+    <div class="user-info">
+      <span class="user-name">新农人阿凯</span>
+      <span class="user-fans">粉丝 12.5万 | 昨日涨粉 +862</span>
+    </div>
+  </div>
+
+  <!-- 核心数据三宫格 -->
+  <div class="card data-grid">
+    <div class="data-item">
+      <div class="data-label">今日播放</div>
+      <div class="data-value">28.3万</div>
+      <div class="data-trend">↑12.7%</div>
+    </div>
+    <div class="data-item">
+      <div class="data-label">今日收益</div>
+      <div class="data-value">¥1,586.92</div>
+      <div class="data-trend">↑27.9%</div>
+    </div>
+    <div class="data-item">
+      <div class="data-label">高潜作品</div>
+      <div class="data-value">1个</div>
+      <div class="data-tip">可助推</div>
+    </div>
+  </div>
+
+  <!-- 快捷功能按钮 -->
+  <div class="card btn-grid">
+    <div class="func-btn" onclick="switchPage('inspire')">AI脚本生成</div>
+    <div class="func-btn" onclick="switchPage('traffic')">流量推爆助推</div>
+    <div class="func-btn" onclick="switchPage('money')">变现路径建议</div>
+  </div>
+
+  <!-- 爆款灵感推荐 -->
+  <div class="card hot-recommend">
+    <div class="card-title">今日爆款灵感（新农人）</div>
+    <div class="recommend-item">
+      <span class="item-title">大棚草莓采摘技巧</span>
+      <span class="item-data">播放568.2万</span>
+      <button class="item-btn" onclick="switchPage('inspire')">一键同款</button>
+    </div>
+  </div>
+
+  <!-- 流量实时预警 -->
+  <div class="card traffic-alert">
+    <div class="card-title">流量预警</div>
+    <div class="alert-content">
+      作品「草莓种植vlog」已进入赛马池 <span class="alert-tag">高潜预警</span>
+    </div>
+    <button class="alert-btn" onclick="switchPage('traffic')">私域互动提升</button>
+  </div>
+
+  <!-- 今日收益拆解 -->
+  <div class="card income-breakdown">
+    <div class="card-title">今日收益拆解</div>
+    <div class="breakdown-list">
+      <span class="breakdown-item">电商 ¥1210</span>
+      <span class="breakdown-item">商单 ¥300</span>
+      <span class="breakdown-item">小游戏 ¥76.92</span>
+    </div>
+    <button class="breakdown-btn" onclick="switchPage('money')">查看全部明细</button>
+  </div>
+</div>
+
+  <!-- 灵感库 -->
+<!-- 灵感库 -->
+<div class="page" id="page-inspire">
+  <div class="page-title">灵感库</div>
+
+  <!-- 搜索栏 -->
+  <div class="search-bar">
+    <input type="text" placeholder="搜索爆款关键词、选题、脚本">
+  </div>
+
+  <!-- 分类标签 -->
+  <div class="category-tags">
+    <span class="tag active">全部</span>
+    <span class="tag">新农人</span>
+    <span class="tag">爆款</span>
+    <span class="tag">短剧</span>
+    <span class="tag">知识付费</span>
+  </div>
+
+  <!-- 三大AI功能 -->
+  <div class="card func-grid">
+    <div class="ai-item">
+      <div class="ai-icon">🔥</div>
+      <div class="ai-title">热点捕捉</div>
+      <div class="ai-desc">全平台TOP1%爆款</div>
+    </div>
+    <div class="ai-item">
+      <div class="ai-icon">🤖</div>
+      <div class="ai-title">AI脚本生成</div>
+      <div class="ai-desc">自动生成口播文案</div>
+    </div>
+    <div class="ai-item">
+      <div class="ai-icon">✨</div>
+      <div class="ai-title">一键同款</div>
+      <div class="ai-desc">可灵AI生成视频</div>
+    </div>
+  </div>
+
+  <!-- 今日爆款推荐 -->
+  <div class="card">
+    <div class="card-title">今日爆款推荐</div>
+    <div class="hot-list">
+      <div class="hot-item">
+        <div class="hot-info">
+          <div class="hot-name">大棚草莓采摘技巧</div>
+          <div class="hot-play">播放 568.2万</div>
+        </div>
+        <button class="hot-btn" onclick="switchPage('inspire')">生成脚本</button>
+      </div>
+      <div class="hot-item">
+        <div class="hot-info">
+          <div class="hot-name">农村散养土鸡养殖秘籍</div>
+          <div class="hot-play">播放 623万</div>
+        </div>
+        <button class="hot-btn" onclick="switchPage('inspire')">生成脚本</button>
+      </div>
+      <div class="hot-item">
+        <div class="hot-info">
+          <div class="hot-name">蔬菜病虫害防治大全</div>
+          <div class="hot-play">播放 486万</div>
+        </div>
+        <button class="hot-btn" onclick="switchPage('inspire')">生成脚本</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- 流量诊断 -->
+<!-- 流量诊断 -->
+<div class="page" id="page-traffic">
+  <div class="page-title">流量诊断</div>
+
+  <!-- 筛选栏 -->
+  <div class="filter-tabs">
+    <span class="filter active">全部作品</span>
+    <span class="filter">赛马池中</span>
+    <span class="filter">冷启中</span>
+    <span class="filter">爆款池</span>
+  </div>
+
+  <!-- 总数据概览 -->
+  <div class="card overview">
+    <div class="overview-item">
+      <div class="overview-label">今日发布</div>
+      <div class="overview-value">3</div>
+    </div>
+    <div class="overview-item">
+      <div class="overview-label">赛马池中</div>
+      <div class="overview-value">1</div>
+    </div>
+    <div class="overview-item">
+      <div class="overview-label">平均播放</div>
+      <div class="overview-value">15.6万</div>
+      <div class="overview-trend">↑8.3%</div>
+    </div>
+  </div>
+
+  <!-- 作品监测列表 -->
+  <div class="card">
+    <div class="card-title">作品实时监测</div>
+
+    <!-- 高潜作品 - 赛马池 -->
+    <div class="traffic-item hot">
+      <div class="traffic-title">草莓种植vlog</div>
+      <div class="traffic-tag">赛马池中 · 高潜预警</div>
+      <div class="traffic-data">
+        曝光 1.8万 · 喜爱度 89分
+      </div>
+      <div class="traffic-btns">
+        <button class="btn-small">私域拉动</button>
+        <button class="btn-small primary">推爆助推</button>
+      </div>
+    </div>
+
+    <!-- 冷启作品 -->
+    <div class="traffic-item">
+      <div class="traffic-title">草莓保存技巧</div>
+      <div class="traffic-tag">冷启中</div>
+      <div class="traffic-data">
+        曝光 2350 · 喜爱度 82分
+      </div>
+      <div class="traffic-btns">
+        <button class="btn-small">实时监测</button>
+        <button class="btn-small">优化建议</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- 变现中心 -->
+<!-- 变现中心 -->
+<div class="page" id="page-money">
+  <div class="page-title">变现中心</div>
+
+  <!-- 今日总收益 -->
+  <div class="card income-card">
+    <div class="income-label">今日总收益</div>
+    <div class="income-price">¥1,586.92</div>
+    <div class="income-sub">
+      昨日：¥1,238.56 &nbsp;&nbsp; 近7天：¥8,692.38<br>
+      本月预估：¥3.2万
+    </div>
+    <div class="withdraw-btn">立即提现 ¥1,586.92</div>
+  </div>
+
+  <!-- 收入结构 -->
+  <div class="card">
+    <div class="card-title">收入结构</div>
+    <div class="income-tags">
+      <span class="tag">电商 76.2%</span>
+      <span class="tag">商单 19.0%</span>
+      <span class="tag">小游戏 4.8%</span>
+      <span class="tag">短剧 0%</span>
+      <span class="tag">知识付费 0%</span>
+    </div>
+  </div>
+
+  <!-- 功能入口 -->
+  <div class="card">
+    <div class="menu-list">
+      <div class="menu-row">电商看板</div>
+      <div class="menu-row">磁力聚星</div>
+      <div class="menu-row">多元分账</div>
+      <div class="menu-row">AI变现指南</div>
+    </div>
+  </div>
+
+  <!-- 分账总数据 -->
+  <div class="card">
+    <div class="card-title">分账总数据</div>
+    <div class="info-row">今日分账收益：<b>¥76.92</b></div>
+    <div class="info-row">本月分账收益：<b>¥328.56</b></div>
+    <div class="info-row">待结算分账：<b>¥238.56</b></div>
+  </div>
+
+  <!-- 小游戏分账 -->
+  <div class="card">
+    <div class="card-title">小游戏分账（核心）</div>
+    <div class="info-row">今日收益：¥76.92</div>
+    <div class="info-row">本月收益：¥328.56</div>
+    <div class="info-row">TOP1：农场大丰收</div>
+    <div class="info-row">今日点击：235</div>
+    <div class="info-row">千次点击收益：¥327.3</div>
+  </div>
+
+  <!-- 短剧分账 -->
+  <div class="card">
+    <div class="card-title">短剧分账</div>
+    <div class="info-row">今日收益：¥0</div>
+    <div class="info-row">本月收益：¥0</div>
+    <div class="tip-text">推荐：新农人短剧（年度分账4亿）→ 去合作</div>
+  </div>
+
+  <!-- 知识付费 -->
+  <div class="card">
+    <div class="card-title">知识付费</div>
+    <div class="info-row">今日收益：¥0</div>
+    <div class="info-row">本月收益：¥0</div>
+    <div class="tip-text">推荐：草莓种植精品课 ¥29.9 → 生成大纲</div>
+  </div>
+
+  <!-- 分账规则 -->
+  <div class="card rule-card">
+    <div class="card-title">分账规则</div>
+    <div class="rule-item">• 小游戏：按点击结算，次月1-5日统一结算</div>
+    <div class="rule-item">• 短剧：按播放/完播结算，平台抽成30%</div>
+    <div class="rule-item">• 知识付费：全额归你，平台收5%技术服务费</div>
+  </div>
+</div>
+
+<!-- 底部导航 -->
+<div class="tabbar">
+  <div class="tab active" data-page="home">首页</div>
+  <div class="tab" data-page="inspire">灵感库</div>
+  <div class="tab" data-page="traffic">流量诊断</div>
+  <div class="tab" data-page="money">变现中心</div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

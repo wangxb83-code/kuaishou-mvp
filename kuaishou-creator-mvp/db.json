@@ -1,0 +1,52 @@
+{
+  "user": {
+    "name": "新农人阿凯",
+    "fans": 125000,
+    "followAdd": 862
+  },
+  "dashboard": {
+    "playToday": 283000,
+    "incomeToday": 1586.92,
+    "hotWork": 1
+  },
+  "income": {
+    "total": 1586.92,
+    "yesterday": 1238.56,
+    "monthEstimate": 32000,
+    "structure": {
+      "shop": 76.2,
+      "ad": 19,
+      "game": 4.8
+    },
+    "game": {
+      "today": 76.92,
+      "month": 328.56,
+      "topGame": "农场大丰收"
+    }
+  },
+  "works": [
+    {
+      "title": "草莓种植vlog",
+      "status": "赛马池中",
+      "level": "高潜预警",
+      "expose": 18000,
+      "score": 89
+    },
+    {
+      "title": "草莓保存技巧",
+      "status": "冷启中",
+      "expose": 2350,
+      "score": 82
+    }
+  ],
+  "hotTopics": [
+    {
+      "title": "大棚草莓采摘技巧",
+      "play": 5682000
+    },
+    {
+      "title": "农村散养土鸡养殖秘籍",
+      "play": 6230000
+    }
+  ]
+}
